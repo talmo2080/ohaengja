@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오행자 교수 · 행복은 선택입니다</title>
+<meta name="description" content="대한민국 대표 웃음치료사 · 인문학 강사 · 작가 오행자 교수 공식 소개 및 섭외 페이지">
+<meta property="og:title" content="오행자 교수 · 행복은 선택입니다">
+<meta property="og:description" content="웃음치료사 · 인문학 강사 · 작가 오행자 교수 공식 섭외 페이지">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --black: #000000;
+    --deep-black: #0A0A0A;
+    --soft-black: #1A1A1A;
+    --card-black: #141414;
+    --white: #FFFFFF;
+    --warm-gray: #E8E8E8;
+    --muted-gray: #888888;
+    --dim-gray: #555555;
+
+    --yellow: #FFD23F;
+    --pink: #FF3D7F;
+    --orange: #FF8C42;
+    --gold: #F4C430;
+    --lime: #B8E986;
+
+    --font-serif: 'Noto Serif KR', 'Playfair Display', serif;
+    --font-sans: 'Noto Sans KR', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--warm-gray);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  /* ===== NAVIGATION ===== */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    padding: 20px 40px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 100;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .nav-logo {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: 1.1rem; letter-spacing: 2px;
+    color: var(--white);
+  }
+  .nav-logo span { color: var(--yellow); }
+  .nav-menu { display: flex; gap: 36px; font-size: 1rem; letter-spacing: 0.5px; }
+  .nav-menu a {
+    color: var(--warm-gray);
+    font-weight: 600;
+    transition: color 0.3s, transform 0.3s;
+    position: relative;
+  }
+  .nav-menu a::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: -6px;
+    width: 100%; height: 2px;
+    background: linear-gradient(90deg, var(--yellow), var(--pink));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .nav-menu a:hover {
+    color: var(--yellow);
+  }
+  .nav-menu a:hover::after {
+    transform: scaleX(1);
+  }
+  .nav-cta {
+    padding: 10px 24px;
+    background: linear-gradient(135deg, var(--pink), var(--orange));
+    color: var(--white); font-weight: 700; font-size: 0.85rem;
+    border-radius: 30px; letter-spacing: 1px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(255,61,127,0.4); }
+
+  @media (max-width: 768px) {
+    .nav { padding: 16px 20px; }
+    .nav-menu { display: none; }
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 120px 40px 60px;
+    position: relative;
+    background:
+      radial-gradient(circle at 20% 30%, rgba(255,210,63,0.08) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(255,61,127,0.08) 0%, transparent 50%),
+      var(--black);
+  }
+  .hero-content {
+    max-width: 1200px; width: 100%;
+    display: grid; grid-template-columns: 1.3fr 1fr; gap: 60px;
+    align-items: center;
+  }
+  .hero-label {
+    font-size: 0.75rem; letter-spacing: 4px;
+    color: var(--gold); font-weight: 500;
+    margin-bottom: 32px;
+  }
+  .hero-name {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 0.95; color: var(--white);
+    margin-bottom: 8px; letter-spacing: -1px;
+  }
+  .hero-name .dot { color: var(--pink); }
+  .hero-hanja {
+    font-family: var(--font-serif); font-weight: 400;
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    letter-spacing: 8px;
+    color: var(--gold);
+    margin-bottom: 32px;
+    opacity: 0.8;
+  }
+  .hero-quote {
+    font-family: var(--font-serif); font-weight: 400;
+    font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+    color: var(--white); line-height: 1.5;
+    margin-bottom: 20px;
+  }
+  .hero-quote .accent {
+    color: var(--yellow); font-weight: 700;
+  }
+  .hero-sub {
+    font-size: 0.95rem; color: var(--muted-gray);
+    margin-bottom: 40px;
+  }
+  .hero-badges {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    margin-bottom: 40px;
+  }
+  .hero-badge {
+    padding: 8px 16px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    font-size: 0.8rem; color: var(--gold);
+    letter-spacing: 0.5px;
+  }
+  .hero-cta {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 18px 40px;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--orange) 50%, var(--yellow) 100%);
+    color: var(--white); font-weight: 700;
+    font-size: 1rem; letter-spacing: 1px;
+    border-radius: 50px;
+    box-shadow: 0 10px 40px rgba(255,61,127,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .hero-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 50px rgba(255,61,127,0.5), 0 0 30px rgba(255,210,63,0.3);
+  }
+  .hero-cta .arrow { transition: transform 0.3s; }
+  .hero-cta:hover .arrow { transform: translateX(5px); }
+
+  .hero-image {
+    position: relative;
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--pink), var(--orange));
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(255,61,127,0.3);
+  }
+  .hero-image::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at center, transparent 30%, rgba(0,0,0,0.3) 100%);
+    z-index: 1;
+  }
+  .hero-image-placeholder {
+    width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.9rem; text-align: center;
+    padding: 20px;
+  }
+
+  @media (max-width: 900px) {
+    .hero-content { grid-template-columns: 1fr; text-align: center; }
+    .hero-image { max-width: 320px; margin: 40px auto 0; }
+    .hero-badges { justify-content: center; }
+  }
+
+  /* ===== SECTION COMMON ===== */
+  section { padding: 120px 40px; position: relative; }
+  .container { max-width: 1200px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 0.75rem; letter-spacing: 4px;
+    margin-bottom: 20px; font-weight: 500;
+  }
+  .section-title {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: var(--white); line-height: 1.1;
+    margin-bottom: 20px;
+  }
+  .section-desc {
+    font-size: 1.05rem; color: var(--muted-gray);
+    max-width: 700px; margin-bottom: 60px;
+  }
+
+  @media (max-width: 768px) {
+    section { padding: 80px 20px; }
+  }
+
+  /* ===== IDENTITIES ===== */
+  .identities { background: var(--deep-black); }
+  .identities .section-label { color: var(--yellow); }
+
+  .identity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .identity-card {
+    padding: 40px 28px;
+    background: var(--card-black);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 16px;
+    transition: transform 0.4s, border-color 0.4s;
+    position: relative; overflow: hidden;
+  }
+  .identity-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 3px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s;
+  }
+  .identity-card:hover { transform: translateY(-8px); }
+  .identity-card:hover::before { transform: scaleX(1); }
+  .identity-card:nth-child(1)::before { background: var(--yellow); }
+  .identity-card:nth-child(1):hover { border-color: var(--yellow); }
+  .identity-card:nth-child(2)::before { background: var(--pink); }
+  .identity-card:nth-child(2):hover { border-color: var(--pink); }
+  .identity-card:nth-child(3)::before { background: var(--gold); }
+  .identity-card:nth-child(3):hover { border-color: var(--gold); }
+  .identity-card:nth-child(4)::before { background: var(--lime); }
+  .identity-card:nth-child(4):hover { border-color: var(--lime); }
+
+  .identity-icon {
+    font-size: 2rem; margin-bottom: 20px;
+  }
+  .identity-label {
+    font-size: 0.7rem; letter-spacing: 3px; font-weight: 500;
+    margin-bottom: 10px;
+  }
+  .identity-card:nth-child(1) .identity-label { color: var(--yellow); }
+  .identity-card:nth-child(2) .identity-label { color: var(--pink); }
+  .identity-card:nth-child(3) .identity-label { color: var(--gold); }
+  .identity-card:nth-child(4) .identity-label { color: var(--lime); }
+  .identity-title {
+    font-family: var(--font-serif); font-weight: 700;
+    font-size: 1.25rem; color: var(--white);
+    margin-bottom: 12px; line-height: 1.4;
+  }
+  .identity-desc {
+    font-size: 0.9rem; color: var(--muted-gray);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 900px) {
+    .identity-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 500px) {
+    .identity-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== ABOUT ===== */
+  .about { background: var(--black); }
+  .about .section-label { color: var(--pink); }
+
+  .about-quote {
+    font-family: var(--font-serif); font-style: italic;
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    color: var(--gold);
+    padding: 30px 40px;
+    border-left: 3px solid var(--gold);
+    margin: 40px 0 50px;
+    line-height: 1.6;
+  }
+  .about-quote .author {
+    display: block; margin-top: 16px;
+    font-size: 0.85rem; color: var(--muted-gray);
+    font-style: normal; letter-spacing: 1px;
+  }
+  .about-text {
+    font-size: 1rem; color: var(--warm-gray);
+    line-height: 1.9; margin-bottom: 24px;
+  }
+  .about-text strong { color: var(--yellow); font-weight: 700; }
+
+  .timeline {
+    margin-top: 60px;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .timeline-item {
+    padding: 24px;
+    background: var(--card-black);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+  .timeline-year {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: 1.5rem; color: var(--pink);
+    margin-bottom: 8px;
+  }
+  .timeline-text { font-size: 0.9rem; color: var(--warm-gray); }
+
+  @media (max-width: 768px) {
+    .timeline { grid-template-columns: 1fr; }
+  }
+
+  /* ===== TOPICS (★ 강조 섹션) ===== */
+  .topics {
+    background:
+      radial-gradient(circle at 50% 0%, rgba(255,210,63,0.1) 0%, transparent 60%),
+      var(--deep-black);
+    padding: 140px 40px;
+  }
+  .topics .section-label { color: var(--yellow); }
+  .topics-header { text-align: center; margin-bottom: 80px; }
+  .topics-header .section-desc { margin: 0 auto; }
+
+  .topics-title-special {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    background: linear-gradient(135deg, var(--yellow), var(--orange), var(--pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+
+  .topics-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+  .topic-card {
+    padding: 28px 20px;
+    background: var(--card-black);
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.08);
+    position: relative; overflow: hidden;
+    transition: all 0.4s;
+    cursor: default;
+  }
+  .topic-card:hover {
+    transform: translateY(-6px);
+    border-color: currentColor;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  }
+  .topic-card.topic-1 { color: var(--yellow); }
+  .topic-card.topic-2 { color: var(--pink); }
+  .topic-card.topic-3 { color: var(--orange); }
+  .topic-card.topic-4 { color: var(--gold); }
+  .topic-card.topic-5 { color: var(--lime); }
+
+  .topic-card::before {
+    content: '';
+    position: absolute; top: -30%; right: -30%;
+    width: 120px; height: 120px;
+    background: currentColor;
+    opacity: 0.06;
+    border-radius: 50%;
+    transition: transform 0.6s;
+  }
+  .topic-card:hover::before {
+    transform: translate(-20%, 20%) scale(1.3);
+  }
+
+  .topic-number {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: 2rem;
+    color: currentColor;
+    line-height: 1;
+    margin-bottom: 14px;
+    opacity: 0.9;
+  }
+  .topic-icon { font-size: 1.4rem; margin-bottom: 10px; }
+  .topic-title {
+    font-family: var(--font-serif); font-weight: 700;
+    font-size: 1.05rem; color: var(--white);
+    margin-bottom: 8px; line-height: 1.35;
+  }
+  .topic-subtitle {
+    font-size: 0.82rem; color: var(--muted-gray);
+    line-height: 1.55;
+  }
+
+  @media (max-width: 1024px) {
+    .topics-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .topics-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 420px) {
+    .topics-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== ACCORDION (접이식) ===== */
+  .details { background: var(--black); }
+  .details .section-label { color: var(--orange); }
+
+  .accordion-list { margin-top: 40px; }
+  .accordion-item {
+    background: var(--card-black);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+  .accordion-item.open { border-color: var(--yellow); }
+
+  .accordion-header {
+    width: 100%;
+    padding: 28px 32px;
+    display: flex; justify-content: space-between; align-items: center;
+    text-align: left;
+    transition: background 0.3s;
+  }
+  .accordion-header:hover { background: rgba(255,255,255,0.02); }
+
+  .accordion-title-group { flex: 1; }
+  .accordion-title {
+    font-family: var(--font-serif); font-weight: 700;
+    font-size: 1.3rem; color: var(--white);
+    margin-bottom: 6px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .accordion-title-icon { font-size: 1.3rem; }
+  .accordion-subtitle {
+    font-size: 0.9rem; color: var(--muted-gray);
+    font-weight: 300;
+  }
+  .accordion-toggle {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--pink), var(--orange));
+    color: var(--white);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; font-weight: 700;
+    flex-shrink: 0;
+    transition: transform 0.4s;
+  }
+  .accordion-item.open .accordion-toggle { transform: rotate(45deg); }
+
+  .accordion-body {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.5s ease, padding 0.3s;
+  }
+  .accordion-item.open .accordion-body {
+    max-height: 3000px;
+  }
+  .accordion-inner {
+    padding: 0 32px 32px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 28px;
+  }
+
+  /* 자격증 그리드 */
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .cert-item {
+    padding: 16px 20px;
+    background: var(--soft-black);
+    border-radius: 10px;
+    border-left: 3px solid var(--yellow);
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .cert-item strong { display: block; color: var(--white); margin-bottom: 2px; }
+  .cert-item span { font-size: 0.8rem; color: var(--muted-gray); }
+
+  /* 방송 출연 */
+  .broadcast-year {
+    margin-bottom: 28px;
+  }
+  .broadcast-year-label {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: 1.8rem; color: var(--pink);
+    margin-bottom: 16px;
+  }
+  .broadcast-list {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
+  }
+  .broadcast-item {
+    padding: 14px 20px;
+    background: var(--soft-black);
+    border-radius: 10px;
+    display: flex; align-items: center; gap: 16px;
+    font-size: 0.9rem;
+  }
+  .broadcast-channel {
+    padding: 4px 10px; border-radius: 4px;
+    font-size: 0.75rem; font-weight: 700;
+    color: var(--black); background: var(--yellow);
+    letter-spacing: 0.5px; flex-shrink: 0;
+  }
+  .broadcast-item.featured {
+    background: linear-gradient(135deg, rgba(255,61,127,0.15), rgba(255,140,66,0.1));
+    border: 1px solid rgba(255,61,127,0.3);
+  }
+
+  /* 강의 이력 */
+  .client-category { margin-bottom: 28px; }
+  .client-category-label {
+    font-size: 0.75rem; letter-spacing: 3px;
+    color: var(--orange); font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .client-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+  }
+  .client-item {
+    padding: 14px 18px;
+    background: var(--soft-black);
+    border-radius: 8px;
+    border-left: 3px solid var(--orange);
+    font-size: 0.88rem;
+  }
+  .client-item strong { color: var(--white); display: block; }
+  .client-item span { font-size: 0.75rem; color: var(--muted-gray); }
+
+  @media (max-width: 768px) {
+    .cert-grid { grid-template-columns: 1fr; }
+    .broadcast-list { grid-template-columns: 1fr; }
+    .client-grid { grid-template-columns: 1fr; }
+    .accordion-header { padding: 20px 22px; }
+    .accordion-inner { padding: 20px 22px 22px; }
+    .accordion-title { font-size: 1.1rem; }
+  }
+
+  /* ===== BOOKS ===== */
+  .books { background: var(--deep-black); }
+  .books .section-label { color: var(--gold); }
+
+  .books-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 16px; margin-top: 40px;
+    max-width: 800px;
+  }
+  .book-card {
+    padding: 18px;
+    background: var(--card-black);
+    border-radius: 12px;
+    border: 1px solid rgba(244,196,48,0.12);
+    transition: all 0.4s;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .book-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px rgba(244,196,48,0.15);
+  }
+  .book-card.featured {
+    background: linear-gradient(135deg, rgba(244,196,48,0.08), rgba(255,140,66,0.04));
+    border-color: rgba(244,196,48,0.3);
+  }
+  .book-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    background: var(--gold); color: var(--black);
+    font-size: 0.65rem; font-weight: 700;
+    border-radius: 3px; letter-spacing: 0.8px;
+    margin-bottom: 10px;
+  }
+  .book-cover {
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--gold), var(--orange));
+    border-radius: 6px;
+    margin-bottom: 14px;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(0,0,0,0.5); font-size: 0.65rem;
+    position: relative; overflow: hidden;
+  }
+  .book-cover::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(135deg, transparent, rgba(0,0,0,0.2));
+  }
+  .book-title {
+    font-family: var(--font-serif); font-weight: 700;
+    font-size: 0.9rem; color: var(--white);
+    line-height: 1.35; margin-bottom: 6px;
+    min-height: 2.4em;
+  }
+  .book-card.featured .book-title { font-size: 0.95rem; }
+  .book-meta {
+    font-size: 0.72rem; color: var(--muted-gray);
+    margin-bottom: 10px;
+  }
+  .book-link-wrap {
+    margin-top: auto;
+  }
+  .book-link {
+    display: inline-block;
+    font-size: 0.72rem;
+    color: var(--muted-gray);
+    letter-spacing: 0.3px;
+    transition: color 0.3s;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 1px;
+  }
+  .book-link:hover {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+  }
+
+  @media (max-width: 1024px) {
+    .books-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .books-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 420px) {
+    .books-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== REQUEST FORM ===== */
+  .request {
+    background:
+      radial-gradient(circle at 50% 100%, rgba(255,61,127,0.15) 0%, transparent 60%),
+      var(--black);
+    padding: 140px 40px;
+  }
+  .request .section-label { color: var(--pink); }
+  .request-header { text-align: center; margin-bottom: 60px; }
+  .request-header .section-desc { margin: 0 auto; }
+
+  .tab-buttons {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 10px; margin-bottom: 30px;
+  }
+  .tab-btn {
+    padding: 20px 16px;
+    background: var(--card-black);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    color: var(--muted-gray);
+    font-size: 0.9rem; font-weight: 500;
+    transition: all 0.3s;
+    text-align: center;
+  }
+  .tab-btn .tab-icon { display: block; font-size: 1.5rem; margin-bottom: 8px; }
+  .tab-btn:hover { color: var(--white); border-color: rgba(255,255,255,0.2); }
+  .tab-btn.active[data-tab="lecture"] { background: rgba(255,210,63,0.15); border-color: var(--yellow); color: var(--yellow); }
+  .tab-btn.active[data-tab="broadcast"] { background: rgba(255,61,127,0.15); border-color: var(--pink); color: var(--pink); }
+  .tab-btn.active[data-tab="event"] { background: rgba(255,140,66,0.15); border-color: var(--orange); color: var(--orange); }
+  .tab-btn.active[data-tab="etc"] { background: rgba(184,233,134,0.15); border-color: var(--lime); color: var(--lime); }
+
+  .form-container {
+    background: var(--card-black);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 40px;
+  }
+  .form-tab-content { display: none; margin-bottom: 30px; }
+  .form-tab-content.active { display: block; }
+
+  .form-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .form-field { display: flex; flex-direction: column; }
+  .form-field.full { grid-column: span 2; }
+  .form-field label {
+    font-size: 0.85rem; color: var(--warm-gray);
+    margin-bottom: 8px; font-weight: 500;
+  }
+  .form-field label .required { color: var(--pink); }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    padding: 14px 18px;
+    background: var(--soft-black);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: border-color 0.3s;
+  }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: none; border-color: var(--yellow);
+  }
+  .form-field textarea { min-height: 120px; resize: vertical; }
+
+  .agreement {
+    display: flex; align-items: center; gap: 10px;
+    margin-top: 24px; margin-bottom: 24px;
+    font-size: 0.85rem; color: var(--muted-gray);
+  }
+  .agreement input { width: 18px; height: 18px; cursor: pointer; accent-color: var(--pink); }
+
+  .submit-btn {
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--orange) 50%, var(--yellow) 100%);
+    color: var(--white);
+    font-size: 1.05rem; font-weight: 700;
+    border-radius: 12px; letter-spacing: 2px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 50px rgba(255,61,127,0.4);
+  }
+  .submit-note {
+    text-align: center; font-size: 0.85rem;
+    color: var(--muted-gray); margin-top: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .tab-buttons { grid-template-columns: repeat(2, 1fr); }
+    .form-container { padding: 24px; }
+    .form-grid { grid-template-columns: 1fr; }
+    .form-field.full { grid-column: span 1; }
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    background: var(--deep-black);
+    padding: 80px 40px 40px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 40px; margin-bottom: 60px;
+  }
+  .footer-brand {
+    font-family: var(--font-serif); font-weight: 900;
+    font-size: 2rem; color: var(--white);
+    margin-bottom: 16px;
+  }
+  .footer-brand span { color: var(--yellow); }
+  .footer-tagline {
+    font-family: var(--font-serif); font-style: italic;
+    color: var(--gold); font-size: 1.1rem;
+    margin-bottom: 24px;
+  }
+  .footer-desc {
+    color: var(--muted-gray); font-size: 0.9rem;
+    max-width: 400px;
+  }
+  .footer-links {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .footer-link {
+    padding: 16px 20px;
+    background: var(--card-black);
+    border-radius: 10px;
+    transition: all 0.3s;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .footer-link:hover {
+    background: var(--soft-black);
+    transform: translateX(5px);
+  }
+  .footer-link-icon { font-size: 1.3rem; }
+  .footer-link-label {
+    font-size: 0.7rem; letter-spacing: 2px;
+    color: var(--yellow); font-weight: 700;
+    margin-bottom: 2px;
+  }
+  .footer-link-value { font-size: 0.9rem; color: var(--white); }
+
+  .footer-bottom {
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    display: flex; justify-content: space-between;
+    flex-wrap: wrap; gap: 20px;
+    font-size: 0.8rem; color: var(--dim-gray);
+  }
+
+  @media (max-width: 768px) {
+    .footer-top { grid-template-columns: 1fr; }
+    .footer-links { grid-template-columns: 1fr; }
+  }
+
+  /* ===== REVEAL ANIMATION ===== */
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <div class="nav-logo">OH<span>·</span>HAENG<span>·</span>JA</div>
+  <div class="nav-menu">
+    <a href="#about">소개</a>
+    <a href="#topics">강의주제</a>
+    <a href="#details">활동이력</a>
+    <a href="#books">저서</a>
+  </div>
+  <a href="#request" class="nav-cta">섭외·제안 →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div>
+      <div class="hero-label">LAUGHTER THERAPIST · HUMANITIES LECTURER · AUTHOR</div>
+      <h1 class="hero-name">OH HAENG JA<span class="dot">.</span></h1>
+      <div class="hero-hanja">吳 行 子</div>
+      <p class="hero-quote">
+        <span class="accent">"행복은 운이 아니라</span><br>
+        선택입니다."
+      </p>
+      <p class="hero-sub">
+        대한민국 대표 웃음치료사 · 인문학 강사 · 작가<br>
+        30년 현장, 수만 명을 웃게 한 오행자 교수
+      </p>
+      <div class="hero-badges">
+        <span class="hero-badge">한국열린사이버대학교 연구교수</span>
+        <span class="hero-badge">봉숭아학당 문화혁신학교 교수</span>
+        <span class="hero-badge">웃자대한민국협회</span>
+      </div>
+      <a href="#request" class="hero-cta">
+        섭외·제안 신청하기
+        <span class="arrow">→</span>
+      </a>
+    </div>
+    <div class="hero-image">
+      <div class="hero-image-placeholder">
+        [ 오행자 교수 프로필 사진 삽입 ]<br>
+        레드 의상 컷 추천
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IDENTITIES -->
+<section class="identities">
+  <div class="container">
+    <div class="section-label">FOUR IDENTITIES</div>
+    <h2 class="section-title">하나의 이름, 네 개의 정체성</h2>
+    <p class="section-desc">웃음치료사에서 시작해, 인문학 강사·작가·상담가로. 오행자 교수는 사람을 회복시키는 모든 방식을 실천합니다.</p>
+
+    <div class="identity-grid">
+      <div class="identity-card">
+        <div class="identity-icon">☀</div>
+        <div class="identity-label">LAUGHTER</div>
+        <h3 class="identity-title">웃음치료사</h3>
+        <p class="identity-desc">15초 박장대소에서 3분 집단 치유까지. 2008년 웃음치료사 1급 이후 30년 현장 경력.</p>
+      </div>
+      <div class="identity-card">
+        <div class="identity-icon">✦</div>
+        <div class="identity-label">LECTURER</div>
+        <h3 class="identity-title">인문학 강사</h3>
+        <p class="identity-desc">한국열린사이버대학교 연구교수. 선택의 힘을 가르치는 인생 철학 강의.</p>
+      </div>
+      <div class="identity-card">
+        <div class="identity-icon">✍</div>
+        <div class="identity-label">AUTHOR</div>
+        <h3 class="identity-title">작가</h3>
+        <p class="identity-desc">저서 5권의 현역 작가. 글로 만나는 오행자의 30년 통찰과 치유의 이야기.</p>
+      </div>
+      <div class="identity-card">
+        <div class="identity-icon">♡</div>
+        <div class="identity-label">COUNSELOR</div>
+        <h3 class="identity-title">상담가</h3>
+        <p class="identity-desc">참생명 자살예방 연구소장. NLP·최면·상담심리 전공자로 실전 상담 전문.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-label">ABOUT</div>
+    <h2 class="section-title">오행자를 소개합니다</h2>
+
+    <blockquote class="about-quote">
+      "행복은 운이 아니라 선택입니다.<br>
+      오늘, 저는 이 마운드에서 그 선택을 던집니다."
+      <span class="author">— 2026.4.7, SSG 랜더스필드 시구 전 소감</span>
+    </blockquote>
+
+    <p class="about-text">
+      <strong>1969년생</strong>, 1995년 교육·출판 현장에서 시작해 30년을 사람의 마음에 닿는 일을 해왔습니다. 2008년 웃음치료사 1급 자격을 취득한 이후, 웃음을 도구로 사람을 회복시키는 길을 걸었습니다.
+    </p>
+    <p class="about-text">
+      2016년 <strong>봉숭아학당 문화혁신학교</strong> 교수로 합류하며 웃음·인문학·스피치를 통합한 독자적 강의 세계를 구축했고, 2025년 <strong>한국열린사이버대학교 연구교수</strong>로 임용되며 학문적 기반을 넓혔습니다. 같은 해 <strong>방송 10회 이상 출연</strong>하며 대한민국 대표 웃음 강사로 자리매김했습니다.
+    </p>
+    <p class="about-text">
+      <strong>17개 전문 자격증</strong>과 <strong>4개 연구소·포럼</strong>을 운영하며, 저서 5권을 통해 현장 경험을 글로 남기고 있습니다. 자살예방·부모교육·분노조절·감정노동 등 삶의 가장 아픈 지점까지 케어하는 통합 케어 전문가입니다.
+    </p>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">2026</div>
+        <div class="timeline-text">SSG 랜더스필드 시구 (강사계 최초)<br>KBS2·JTBC·채널A·SPOTV 연속 출연</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-text">한국열린사이버대학교 연구교수 임용<br>방송 10회+ 출연, LG전자·인천공항공사 강연</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2024</div>
+        <div class="timeline-text">저서 《너 이렇게 살아봤어?》 출간<br>워크맨(구독자 400만) 출연</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS (★ 강조 섹션) -->
+<section class="topics" id="topics">
+  <div class="container">
+    <div class="topics-header">
+      <div class="section-label" style="color: var(--yellow);">SIGNATURE LECTURES</div>
+      <h2 class="topics-title-special">5대 대표 강의</h2>
+      <p class="section-desc">대기업·공공기관·복지기관에서 가장 많이 찾는<br>오행자 교수의 시그니처 강연 5선</p>
+    </div>
+
+    <div class="topics-grid">
+      <div class="topic-card topic-1">
+        <div class="topic-number">01</div>
+        <div class="topic-icon">🌻</div>
+        <h3 class="topic-title">웃음으로 삶을 치유하다</h3>
+        <p class="topic-subtitle">나를 찾아 떠나는 여행 — 내 안의 진짜 나를 만나는 웃음 여정</p>
+      </div>
+      <div class="topic-card topic-2">
+        <div class="topic-number">02</div>
+        <div class="topic-icon">🌺</div>
+        <h3 class="topic-title">웃음 꽃을 피우다</h3>
+        <p class="topic-subtitle">관계를 변화시키는 마법의 기술 — 가족·동료·이웃과의 소통 회복</p>
+      </div>
+      <div class="topic-card topic-3">
+        <div class="topic-number">03</div>
+        <div class="topic-icon">🍊</div>
+        <h3 class="topic-title">웃음으로 시작하다</h3>
+        <p class="topic-subtitle">스트레스와 불안을 날리는 행복 처방전</p>
+      </div>
+      <div class="topic-card topic-4">
+        <div class="topic-number">04</div>
+        <div class="topic-icon">💎</div>
+        <h3 class="topic-title">웃음으로 함께 성장하다</h3>
+        <p class="topic-subtitle">협력과 발전을 이루는 소통 리더십</p>
+      </div>
+      <div class="topic-card topic-5">
+        <div class="topic-number">05</div>
+        <div class="topic-icon">🌿</div>
+        <h3 class="topic-title">웃음으로 미래를 꿈꾸다</h3>
+        <p class="topic-subtitle">긍정적인 에너지로 가득 채우는 삶</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETAILS (접이식 아코디언) -->
+<section class="details" id="details">
+  <div class="container">
+    <div class="section-label">CREDENTIALS & HISTORY</div>
+    <h2 class="section-title">오행자 교수의 발자취</h2>
+    <p class="section-desc">30년 현장의 기록 — 클릭하면 상세 이력이 펼쳐집니다.</p>
+
+    <div class="accordion-list">
+
+      <!-- 자격사항 -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="accordion-title-group">
+            <div class="accordion-title"><span class="accordion-title-icon">📋</span> 자격사항</div>
+            <div class="accordion-subtitle">17개의 전문 자격증 · NLP·심리상담·웃음치료·평생교육</div>
+          </div>
+          <div class="accordion-toggle">+</div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-inner">
+            <div class="cert-grid">
+              <div class="cert-item"><strong>웃음치료사 1급</strong><span>2008 · 한국웃음치료연구소</span></div>
+              <div class="cert-item"><strong>레크리에이션 1급</strong><span>2008 · 한국웃음치료연구소</span></div>
+              <div class="cert-item"><strong>심리상담사 1급</strong><span>2013 · 한국상담문화원</span></div>
+              <div class="cert-item"><strong>평생교육사 2급</strong><span>2015 · 교육부장관</span></div>
+              <div class="cert-item"><strong>NLP 마스터프랙티셔너</strong><span>2010 · 정동문변화성공트레이닝</span></div>
+              <div class="cert-item"><strong>행복웃음MBA 명강사</strong><span>2010 · 한국행복웃음아카데미</span></div>
+              <div class="cert-item"><strong>부모교육 코칭지도사 1급</strong><span>2017 · YJ강사비전아카데미</span></div>
+              <div class="cert-item"><strong>독서지도사 1급</strong><span>2017 · 한국자격검정진흥원</span></div>
+              <div class="cert-item"><strong>분노조절 상담사 2급</strong><span>2016 · 한국상담협회</span></div>
+              <div class="cert-item"><strong>직무스트레스관리사</strong><span>2011 · 한국직업능력평가원</span></div>
+              <div class="cert-item"><strong>감정노동관리사</strong><span>2013 · 감정노동연구소</span></div>
+              <div class="cert-item"><strong>학교폭력예방상담사</strong><span>2014 · 한국약물예방교육개발원</span></div>
+              <div class="cert-item"><strong>약물예방상담교육강사</strong><span>2015 · 한국약물예방교육개발원</span></div>
+              <div class="cert-item"><strong>방재안전관리사 1급</strong><span>2016 · 119재난안전교육진흥원</span></div>
+              <div class="cert-item"><strong>실버여가레크리에이션</strong><span>2010 · 한국웃음연구협회</span></div>
+              <div class="cert-item"><strong>실버웃음건강지도사</strong><span>2010 · 한국웃음연구협회</span></div>
+              <div class="cert-item"><strong>동화구연지도사 2급</strong><span>2012 · 평생교육진흥연구회</span></div>
+              <div class="cert-item"><strong>한국형인성훈련강사</strong><span>2013 · 홍익뿌리교육연구원</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 방송출연 -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="accordion-title-group">
+            <div class="accordion-title"><span class="accordion-title-icon">📺</span> 방송 출연 이력</div>
+            <div class="accordion-subtitle">KBS · MBC · JTBC · 채널A · EBS · MBN 외 25회+</div>
+          </div>
+          <div class="accordion-toggle">+</div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-inner">
+
+            <div class="broadcast-year">
+              <div class="broadcast-year-label">2026</div>
+              <div class="broadcast-list">
+                <div class="broadcast-item featured"><span class="broadcast-channel">KBS2</span>살림남 (박서진 가수 편) · 5.2</div>
+                <div class="broadcast-item featured"><span class="broadcast-channel">뉴스공장</span>탁현민의 더 뷰티플 · 4.18</div>
+                <div class="broadcast-item featured"><span class="broadcast-channel">SPOTV</span>인천프로야구 시구 · 4.7</div>
+                <div class="broadcast-item featured"><span class="broadcast-channel">채널A</span>잘 살면 좋잖아 · 3.11</div>
+                <div class="broadcast-item featured"><span class="broadcast-channel">JTBC</span>입만 살았네 · 1월</div>
+              </div>
+            </div>
+
+            <div class="broadcast-year">
+              <div class="broadcast-year-label">2025</div>
+              <div class="broadcast-list">
+                <div class="broadcast-item"><span class="broadcast-channel">KBS</span>굿모닝 대한민국 잡스 · 12월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">MBC</span>기분좋은날 · 6월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">MBN</span>알토란 · 5월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">MBC</span>살맛나는 세상 · 4월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">KBS Joy</span>무엇이든 물어보살 309화 · 3월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">KBS</span>아침마당 · 2월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">MBC</span>생방송 오늘의 아침 · 1월</div>
+                <div class="broadcast-item"><span class="broadcast-channel">유튜브</span>워크맨/워크돌 (400만) · 1월</div>
+              </div>
+            </div>
+
+            <div class="broadcast-year">
+              <div class="broadcast-year-label">2024 이전</div>
+              <div class="broadcast-list">
+                <div class="broadcast-item"><span class="broadcast-channel">EBS</span>PD로그 · 2024.12</div>
+                <div class="broadcast-item"><span class="broadcast-channel">KBS2</span>살림남 · 2023.8</div>
+                <div class="broadcast-item"><span class="broadcast-channel">KBS2</span>홍김동전 · 2023.7</div>
+                <div class="broadcast-item"><span class="broadcast-channel">팜트리</span>팜트리아일랜드 · 2023.7</div>
+                <div class="broadcast-item"><span class="broadcast-channel">E채널</span>개며느리 · 2022.11</div>
+                <div class="broadcast-item"><span class="broadcast-channel">굿모닝FM</span>장성규입니다 · 2022.9</div>
+                <div class="broadcast-item"><span class="broadcast-channel">EBS</span>파란만장 인생 이야기 · 2020.11</div>
+                <div class="broadcast-item"><span class="broadcast-channel">KBS1</span>황금연못 · 2017.11</div>
+                <div class="broadcast-item"><span class="broadcast-channel">KBS</span>TV 비평 · 2012.8</div>
+                <div class="broadcast-item"><span class="broadcast-channel">SBS</span>세상에 이런 일이 · 2011.11</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- 강의이력 -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="accordion-title-group">
+            <div class="accordion-title"><span class="accordion-title-icon">🏢</span> 대기업·공공기관 출강 이력</div>
+            <div class="accordion-subtitle">LG전자 · 인천공항공사 · KT리빙 · 한국야쿠르트 외 다수 (2025~2026)</div>
+          </div>
+          <div class="accordion-toggle">+</div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-inner">
+
+            <div class="client-category">
+              <div class="client-category-label">▸ 대기업 · 공기업</div>
+              <div class="client-grid">
+                <div class="client-item"><strong>LG전자</strong><span>2025.9.18</span></div>
+                <div class="client-item"><strong>인천공항공사</strong><span>2025.11.24</span></div>
+                <div class="client-item"><strong>KT리빙</strong><span>2025.12.23</span></div>
+                <div class="client-item"><strong>한국야쿠르트</strong><span>2025.10.16</span></div>
+              </div>
+            </div>
+
+            <div class="client-category">
+              <div class="client-category-label">▸ 공공기관 · 지자체</div>
+              <div class="client-grid">
+                <div class="client-item"><strong>경남교육청 공무원</strong><span>2025.11.28</span></div>
+                <div class="client-item"><strong>용인교육청</strong><span>2025.8.12</span></div>
+                <div class="client-item"><strong>방송통신대학</strong><span>2025.11.12</span></div>
+                <div class="client-item"><strong>화성시문화재단</strong><span>2026.4.13</span></div>
+                <div class="client-item"><strong>동작구보건소</strong><span>2025.10.14</span></div>
+                <div class="client-item"><strong>성북구보건소</strong><span>2025.9.30</span></div>
+                <div class="client-item"><strong>안성시보건소</strong><span>2025.6.17</span></div>
+                <div class="client-item"><strong>서대문구 육아지원센터</strong><span>2025.7.3</span></div>
+              </div>
+            </div>
+
+            <div class="client-category">
+              <div class="client-category-label">▸ 재단 · 협회 · 조합</div>
+              <div class="client-grid">
+                <div class="client-item"><strong>생명보험사회공헌재단</strong><span>2025.10~11</span></div>
+                <div class="client-item"><strong>한국육아교육행정협의회</strong><span>2025.12.12</span></div>
+                <div class="client-item"><strong>수원축산업협동조합</strong><span>2026.1.22</span></div>
+                <div class="client-item"><strong>대구사과농협협동조합</strong><span>2025.12.4</span></div>
+              </div>
+            </div>
+
+            <div class="client-category">
+              <div class="client-category-label">▸ IT · 문화</div>
+              <div class="client-grid">
+                <div class="client-item"><strong>지미션 (IT 기업)</strong><span>2025.7.16</span></div>
+                <div class="client-item"><strong>하이파이브 영화 시사회</strong><span>2025.6.19</span></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section class="books" id="books">
+  <div class="container">
+    <div class="section-label">PUBLICATIONS</div>
+    <h2 class="section-title">작가, 오행자</h2>
+    <p class="section-desc">30년 현장, 5권의 책. 현역 작가로서 꾸준히 글을 남기고 있습니다.</p>
+
+    <div class="books-grid">
+      <div class="book-card featured">
+        <span class="book-badge">NEW · 2024</span>
+        <div class="book-cover">[ 표지 ]</div>
+        <h3 class="book-title">너 이렇게 살아봤어?</h3>
+        <div class="book-meta">2024.8 · 좋은땅</div>
+        <div class="book-link-wrap">
+          <a href="https://www.aladin.co.kr/search/wsearchresult.aspx?SearchWord=%EB%84%88+%EC%9D%B4%EB%A0%87%EA%B2%8C+%EC%82%B4%EC%95%84%EB%B4%A4%EC%96%B4+%EC%98%A4%ED%96%89%EC%9E%90" target="_blank" class="book-link">알라딘에서 보기</a>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover">[ 표지 ]</div>
+        <h3 class="book-title">봉숭아학당에서 다시 피어나는 꽃</h3>
+        <div class="book-meta">2020.7 · 좋은땅</div>
+        <div class="book-link-wrap">
+          <a href="https://www.aladin.co.kr/search/wsearchresult.aspx?SearchWord=%EB%B4%89%EC%88%AD%EC%95%84%ED%95%99%EB%8B%B9%EC%97%90%EC%84%9C+%EB%8B%A4%EC%8B%9C+%ED%94%BC%EC%96%B4%EB%82%98%EB%8A%94+%EA%BD%83" target="_blank" class="book-link">알라딘에서 보기</a>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover">[ 표지 ]</div>
+        <h3 class="book-title">세상에 아프지 않은 사람은 없다</h3>
+        <div class="book-meta">2018.12 · 좋은땅</div>
+        <div class="book-link-wrap">
+          <a href="https://www.aladin.co.kr/search/wsearchresult.aspx?SearchWord=%EC%84%B8%EC%83%81%EC%97%90+%EC%95%84%ED%94%84%EC%A7%80+%EC%95%8A%EC%9D%80+%EC%82%AC%EB%9E%8C%EC%9D%80+%EC%97%86%EB%8B%A4+%EC%98%A4%ED%96%89%EC%9E%90" target="_blank" class="book-link">알라딘에서 보기</a>
+        </div>
+      </div>
+    </div>
+
+      <div class="book-card">
+        <div class="book-cover">[ 표지 ]</div>
+        <h3 class="book-title">2016 대한민국 명강사 33인 소통리더십</h3>
+        <div class="book-meta">2016.4 · 성공시대 · 공저</div>
+      </div>
+
+      <div class="book-card">
+        <div class="book-cover">[ 표지 ]</div>
+        <h3 class="book-title">토닥토닥 힐링수다</h3>
+        <div class="book-meta">2015.10 · 동천문학사</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUEST FORM -->
+<section class="request" id="request">
+  <div class="container">
+    <div class="request-header">
+      <div class="section-label">REQUEST</div>
+      <h2 class="section-title">오행자 교수를 만나고 싶으신가요?</h2>
+      <p class="section-desc">강연·방송·행사·기타 어떤 제안이든 환영합니다.<br>아래 신청 유형을 선택하시고 내용을 남겨주세요.</p>
+    </div>
+
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="lecture" onclick="switchTab('lecture')">
+        <span class="tab-icon">☀</span>
+        강연 요청
+      </button>
+      <button class="tab-btn" data-tab="broadcast" onclick="switchTab('broadcast')">
+        <span class="tab-icon">✦</span>
+        방송·유튜브 출연
+      </button>
+      <button class="tab-btn" data-tab="event" onclick="switchTab('event')">
+        <span class="tab-icon">🌺</span>
+        행사 초청
+      </button>
+      <button class="tab-btn" data-tab="etc" onclick="switchTab('etc')">
+        <span class="tab-icon">◎</span>
+        기타 문의
+      </button>
+    </div>
+
+    <form class="form-container" onsubmit="submitForm(event)">
+
+      <!-- 강연 요청 -->
+      <div class="form-tab-content active" id="tab-lecture">
+        <div class="form-grid">
+          <div class="form-field">
+            <label>강연 유형</label>
+            <select>
+              <option>선택해주세요</option>
+              <option>기업 사내교육</option>
+              <option>관공서·공공기관</option>
+              <option>복지관·보건소</option>
+              <option>교회·종교단체</option>
+              <option>학교·교육기관</option>
+              <option>기타</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>대상 청중</label>
+            <select>
+              <option>선택해주세요</option>
+              <option>직장인</option>
+              <option>시니어</option>
+              <option>학생</option>
+              <option>일반인</option>
+              <option>혼합</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>예상 인원</label>
+            <input type="text" placeholder="예: 100명">
+          </div>
+          <div class="form-field">
+            <label>희망 일시</label>
+            <input type="text" placeholder="예: 2026년 6월 중">
+          </div>
+          <div class="form-field full">
+            <label>희망 강의 주제 (중복 선택 가능)</label>
+            <select>
+              <option>선택해주세요</option>
+              <option>01. 웃음으로 삶을 치유하다</option>
+              <option>02. 웃음 꽃을 피우다 (관계)</option>
+              <option>03. 웃음으로 시작하다 (스트레스 해소)</option>
+              <option>04. 웃음으로 함께 성장하다 (리더십)</option>
+              <option>05. 웃음으로 미래를 꿈꾸다 (긍정에너지)</option>
+              <option>추천받고 싶어요</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 방송 출연 -->
+      <div class="form-tab-content" id="tab-broadcast">
+        <div class="form-grid">
+          <div class="form-field">
+            <label>매체 유형</label>
+            <select>
+              <option>선택해주세요</option>
+              <option>지상파 TV</option>
+              <option>종편·케이블</option>
+              <option>라디오</option>
+              <option>유튜브 채널</option>
+              <option>팟캐스트</option>
+              <option>기타</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>녹화/방송 예정일</label>
+            <input type="text" placeholder="예: 2026년 6월 초">
+          </div>
+          <div class="form-field full">
+            <label>프로그램명 / 채널명</label>
+            <input type="text" placeholder="예: OOO 프로그램">
+          </div>
+        </div>
+      </div>
+
+      <!-- 행사 초청 -->
+      <div class="form-tab-content" id="tab-event">
+        <div class="form-grid">
+          <div class="form-field">
+            <label>행사 유형</label>
+            <select>
+              <option>선택해주세요</option>
+              <option>시구·축제</option>
+              <option>기업 행사</option>
+              <option>이벤트 MC</option>
+              <option>페스티벌</option>
+              <option>기타</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>행사 일시</label>
+            <input type="text" placeholder="예: 2026년 6월 15일">
+          </div>
+          <div class="form-field full">
+            <label>행사명 · 장소</label>
+            <input type="text" placeholder="예: OOO 페스티벌 · 인천 OO구장">
+          </div>
+          <div class="form-field full">
+            <label>요청 역할</label>
+            <input type="text" placeholder="예: 오프닝 시구, MC, 축사 등">
+          </div>
+        </div>
+      </div>
+
+      <!-- 기타 문의 -->
+      <div class="form-tab-content" id="tab-etc">
+        <div class="form-grid">
+          <div class="form-field full">
+            <label>문의 유형</label>
+            <select>
+              <option>선택해주세요</option>
+              <option>협업 제안</option>
+              <option>출판 관련</option>
+              <option>교육과정 개설</option>
+              <option>언론 인터뷰</option>
+              <option>봉숭아학당 참여</option>
+              <option>기타</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 공통 입력 -->
+      <div class="form-grid" style="margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.05);">
+        <div class="form-field">
+          <label>이름 <span class="required">*</span></label>
+          <input type="text" required>
+        </div>
+        <div class="form-field">
+          <label>소속 · 직책 <span class="required">*</span></label>
+          <input type="text" required placeholder="예: OO기업 교육팀장">
+        </div>
+        <div class="form-field">
+          <label>연락처 <span class="required">*</span></label>
+          <input type="tel" required placeholder="010-0000-0000">
+        </div>
+        <div class="form-field">
+          <label>이메일</label>
+          <input type="email" placeholder="example@email.com">
+        </div>
+        <div class="form-field full">
+          <label>자세한 내용 <span class="required">*</span></label>
+          <textarea required placeholder="제안 내용을 자유롭게 작성해주세요. 구체적일수록 빠른 회신이 가능합니다."></textarea>
+        </div>
+      </div>
+
+      <label class="agreement">
+        <input type="checkbox" required>
+        개인정보 수집·이용에 동의합니다. 수집된 정보는 섭외·상담 목적 외에는 사용되지 않습니다.
+      </label>
+
+      <button type="submit" class="submit-btn">섭외·제안 신청하기 →</button>
+
+      <p class="submit-note">
+        ✉ 영업일 기준 1–2일 이내에 <strong style="color: var(--yellow);">이문태 매니저</strong>가 연락드립니다.<br>
+        급하신 경우 <strong style="color: var(--pink);">010-3708-3652</strong>로 직접 연락 주세요.
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">OH <span>·</span> HAENG <span>·</span> JA</div>
+        <div class="footer-tagline">"행복은 운이 아니라 선택입니다"</div>
+        <p class="footer-desc">
+          대한민국 대표 웃음치료사 · 인문학 강사 · 작가<br>
+          웃자대한민국협회 · 봉숭아학당 문화혁신학교
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:010-3708-3652" class="footer-link">
+          <span class="footer-link-icon">📱</span>
+          <div>
+            <div class="footer-link-label">MANAGER</div>
+            <div class="footer-link-value">이문태 소장 · 010-3708-3652</div>
+          </div>
+        </a>
+        <a href="mailto:ohj7159@naver.com" class="footer-link">
+          <span class="footer-link-icon">✉</span>
+          <div>
+            <div class="footer-link-label">EMAIL</div>
+            <div class="footer-link-value">ohj7159@naver.com</div>
+          </div>
+        </a>
+        <a href="https://www.youtube.com/@%ED%86%A0%EB%8B%A5%ED%86%A0%EB%8B%A5%ED%96%89%EC%9E%90tv" target="_blank" class="footer-link">
+          <span class="footer-link-icon">▶</span>
+          <div>
+            <div class="footer-link-label">YOUTUBE</div>
+            <div class="footer-link-value">토닥토닥행자TV · 구독자 5.3만</div>
+          </div>
+        </a>
+        <a href="https://blog.naver.com/smilekorean1" target="_blank" class="footer-link">
+          <span class="footer-link-icon">N</span>
+          <div>
+            <div class="footer-link-label">BLOG</div>
+            <div class="footer-link-value">네이버 블로그</div>
+          </div>
+        </a>
+        <a href="https://cafe.naver.com/kk304915" target="_blank" class="footer-link">
+          <span class="footer-link-icon">☕</span>
+          <div>
+            <div class="footer-link-label">CAFE</div>
+            <div class="footer-link-value">웃자대한민국 네이버 카페</div>
+          </div>
+        </a>
+        <a href="https://www.youtube.com/@%EC%84%B1%EC%B0%BD%EC%9A%B4-i4d" target="_blank" class="footer-link">
+          <span class="footer-link-icon">🌸</span>
+          <div>
+            <div class="footer-link-label">BONGSOONGAH</div>
+            <div class="footer-link-value">봉숭아학당 · 봉당TV</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 오행자 교수 공식 페이지 · 웃자대한민국협회</div>
+      <div>제작 · 이음미디어 · editor@eummedia.kr</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ===== 아코디언 토글 =====
+  function toggleAccordion(btn) {
+    const item = btn.parentElement;
+    item.classList.toggle('open');
+  }
+
+  // ===== 탭 전환 =====
+  function switchTab(tabName) {
+    // 버튼 active 변경
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.classList.remove('active');
+      if (btn.dataset.tab === tabName) btn.classList.add('active');
+    });
+    // 컨텐츠 전환
+    document.querySelectorAll('.form-tab-content').forEach(content => {
+      content.classList.remove('active');
+    });
+    document.getElementById('tab-' + tabName).classList.add('active');
+  }
+
+  // ===== 폼 제출 =====
+  function submitForm(e) {
+    e.preventDefault();
+    alert('섭외 신청이 접수되었습니다.\n이문태 매니저(010-3708-3652)가 1–2일 이내에 연락드립니다.\n감사합니다!');
+    // 실제 배포 시 Formspree나 Google Form 연동 URL로 교체
+  }
+
+  // ===== 스크롤 리빌 애니메이션 =====
+  const revealElements = document.querySelectorAll('.identity-card, .topic-card, .accordion-item, .book-card, .timeline-item');
+  revealElements.forEach(el => el.classList.add('reveal'));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  revealElements.forEach(el => observer.observe(el));
+
+  // ===== 부드러운 스크롤 (네비 메뉴 클릭 시) =====
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href.length > 1) {
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+
+  // ===== 네비 배경 스크롤 효과 =====
+  const nav = document.querySelector('.nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {
+      nav.style.background = 'rgba(0,0,0,0.95)';
+    } else {
+      nav.style.background = 'rgba(0,0,0,0.7)';
+    }
+  });
+</script>
+
+</body>
+</html>
